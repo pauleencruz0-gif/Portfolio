@@ -1,0 +1,38 @@
+<DOCTYPE html>
+<html>
+<head>
+<title> Portfolio </title>
+</head>
+
+<body>
+<h1>My Portfolio </h1>
+<img src="porfolio.jpg" width="200" height="200" alt="My Picture">
+
+<h1> Pauleen C. Cruz </h1>
+<p> Age:20 years old </p>
+
+<hr>
+
+<h2> My Hobbies</h2>
+
+<ul>
+<li>Listening to Music</li>
+<li>Watching Movies</li>
+<li>Playing Online Games</li>
+</ul>
+
+<h2> Contact Me</h2>
+
+</p>
+
+<h2>Login Form</h2>
+
+<form>
+<input type="text" placeholder="Enter your name" autofocus>
+<br>
+<br>
+<input type="submit" value="Login">
+</form>
+
+</body>
+</html>
