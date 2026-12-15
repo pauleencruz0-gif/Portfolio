@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Login</title>
+</head>
+<body>
+
+    <h2>Login Form</h2>
+
+    Username:
+    <input type="text" id="username">
+    <br><br>
+
+    Password:
+    <input type="password" id="password">
+    <br><br>
+
+    <button id="loginBtn" onclick="login()">Login</button>
+
+    <p id="message"></p>
+    <p id="attempts">Attempts left: 3</p>
+
+    <script>
+        let count = 0;
+
+        function login() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (count >= 3) {
+                return;
+            }
+
+            if (user == "admin" && pass == "12345") {
+                document.getElementById("message").innerHTML = "Login Successful!";
+                document.getElementById("loginBtn").disabled = true;
+            } else {
+                count++;
+
+                document.getElementById("message").innerHTML = "Invalid credential";
+                document.getElementById("attempts").innerHTML =
+                    "Attempts left: " + (3 - count);
+
+                if (count == 3) {
+                    document.getElementById("loginBtn").disabled = true;
+                    document.getElementById("message").innerHTML =
+                        "Maximum attempts reached!";
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
